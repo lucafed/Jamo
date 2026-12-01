@@ -6,7 +6,7 @@
     "lng": 10.8686,
     "radius_km": 120
   },
-  "generated_at": "2026-11-24T13:27:26.556Z",
+  "generated_at": "2026-12-01T20:40:03.713Z",
   "places": [
     {
       "id": "node:62513274",
@@ -8455,8 +8455,8 @@
     {
       "id": "node:69300493",
       "name": "Cavezzo",
-      "lat": 44.8365,
-      "lon": 11.0294353,
+      "lat": 44.8366274,
+      "lon": 11.0294407,
       "type": "borghi",
       "visibility": "classica",
       "tags": [
@@ -37283,7 +37283,7 @@
       "id": "relation:44829",
       "name": "Vigonovo",
       "lat": 45.3877552,
-      "lon": 12.0083122,
+      "lon": 12.0083133,
       "type": "borghi",
       "visibility": "classica",
       "tags": [
@@ -49721,7 +49721,7 @@
       "id": "relation:46107",
       "name": "Calolziocorte",
       "lat": 45.7952521,
-      "lon": 9.4472945,
+      "lon": 9.4472435,
       "type": "borghi",
       "visibility": "classica",
       "tags": [
@@ -50368,7 +50368,7 @@
     {
       "id": "relation:46205",
       "name": "Vercurago",
-      "lat": 45.8096889,
+      "lat": 45.8097711,
       "lon": 9.4267986,
       "type": "borghi",
       "visibility": "classica",
@@ -55169,6 +55169,7 @@
         "admin_level=8",
         "boundary=administrative",
         "name=Ziano di Fiemme",
+        "name:lld=Juan de Fiem",
         "population=1747",
         "population:date=2026-08-28",
         "ref:ISTAT=022226",
