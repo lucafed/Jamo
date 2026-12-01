@@ -3,7 +3,7 @@
   "country": "IT",
   "area": "Veneto",
   "label_it": "Veneto • Borghi (turistici + piccoli)",
-  "generated_at": "2026-11-17T11:27:49.597Z",
+  "generated_at": "2026-12-01T20:20:01.655Z",
   "places": [
     {
       "id": "node:64776973",
@@ -268,7 +268,7 @@
     },
     {
       "id": "node:64777145",
-      "name": "Santa Crestina - Santa Cristina - Sankt Christina",
+      "name": "Santa Cristina - Santa Cristina - Sankt Christina",
       "lat": 46.5590697,
       "lon": 11.7154906,
       "type": "borgo",
@@ -277,10 +277,10 @@
       "tags": [
         "alt_name:lld=Santa Cristina Gherdëina",
         "gfoss_id=2835",
-        "name=Santa Crestina - Santa Cristina - Sankt Christina",
+        "name=Santa Cristina - Santa Cristina - Sankt Christina",
         "name:de=Sankt Christina in Gröden",
         "name:it=Santa Cristina Valgardena",
-        "name:lld=Santa Crestina",
+        "name:lld=Santa Cristina",
         "note=There is contention about the village name: sometimes it is spelled with \"e\", sometimes with \"i\". The signpost on the road says \"e\", and that is what most people will see.",
         "note_1=The signpost spells \"e\": https://commons.wikimedia.org/wiki/Category:Santa_Cristina_Gherd%C3%ABina#/media/File:Ortstafel_S._Crestina.JPG",
         "note_2=The administration spells \"i\": https://commons.wikimedia.org/wiki/Category:Santa_Cristina_Gherd%C3%ABina#/media/File:Briefkopf_scristina.jpg",
@@ -290,7 +290,7 @@
         "source=geodati.gfoss.it",
         "website=https://www.sanktchristina.eu",
         "wikidata=Q504253",
-        "wikipedia=de:St. Christina in Gröden"
+        "wikipedia=lld:Santa Cristina"
       ],
       "score": 93
     },
@@ -876,8 +876,8 @@
     {
       "id": "node:69300493",
       "name": "Cavezzo",
-      "lat": 44.8365,
-      "lon": 11.0294353,
+      "lat": 44.8366274,
+      "lon": 11.0294407,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -3255,8 +3255,8 @@
     {
       "id": "node:62513274",
       "name": "Sabbioneta",
-      "lat": 44.9984358,
-      "lon": 10.4885871,
+      "lat": 44.9983154,
+      "lon": 10.4898048,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -4729,6 +4729,7 @@
         "name=Ziano di Fiemme",
         "name:de=Zanonberg",
         "name:it=Ziano di Fiemme",
+        "name:lld=Juan de Fiem",
         "place=village",
         "population=1550",
         "source=geodati.gfoss.it",
@@ -5113,8 +5114,8 @@
     {
       "id": "node:64776770",
       "name": "Calceranica al Lago",
-      "lat": 46.004241,
-      "lon": 11.242883,
+      "lat": 46.0042231,
+      "lon": 11.2429562,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -7015,7 +7016,7 @@
         "population=4484",
         "source=geodati.gfoss.it",
         "wikidata=Q255568",
-        "wikipedia=en:Urtijëi"
+        "wikipedia=lld:Urtijëi"
       ],
       "score": 85
     },
@@ -7298,7 +7299,7 @@
         "source=geodati.gfoss.it",
         "wikidata=Q499129",
         "wikimedia_commons=Category:Sëlva",
-        "wikipedia=de:Wolkenstein in Gröden"
+        "wikipedia=lld:Sëlva"
       ],
       "score": 85
     },
@@ -7387,7 +7388,7 @@
     },
     {
       "id": "node:64777172",
-      "name": "Waidbruck - Ponte Gardena",
+      "name": "Waidbruck - Ponte Gardena - Pruce",
       "lat": 46.5982585,
       "lon": 11.5318969,
       "type": "borgo",
@@ -7395,7 +7396,7 @@
       "visibility": "classica",
       "tags": [
         "gfoss_id=2816",
-        "name=Waidbruck - Ponte Gardena",
+        "name=Waidbruck - Ponte Gardena - Pruce",
         "name:de=Waidbruck",
         "name:it=Ponte Gardena",
         "name:lld=Pruca",
@@ -9449,8 +9450,8 @@
         "name=Saletto",
         "place=village",
         "population=1592",
-        "wikidata=Q30029715",
-        "wikipedia=it:Saletto"
+        "wikidata=Q34401",
+        "wikipedia=it:Saletto (Borgo Veneto)"
       ],
       "score": 85
     },
@@ -16683,6 +16684,7 @@
         "name=St. Magdalena - Santa Maddalena",
         "name:de=St. Magdalena",
         "name:it=Santa Maddalena",
+        "name:lld=Santa Madalena",
         "place=village",
         "wikidata=Q33481488"
       ],
@@ -18169,8 +18171,8 @@
     {
       "id": "node:344715377",
       "name": "Tombelle",
-      "lat": 45.3967989,
-      "lon": 11.9826835,
+      "lat": 45.3961478,
+      "lon": 11.9816447,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -19825,8 +19827,8 @@
     {
       "id": "node:407995127",
       "name": "Fiumicello",
-      "lat": 45.5065058,
-      "lon": 11.9550824,
+      "lat": 45.5060576,
+      "lon": 11.9554347,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -31802,6 +31804,7 @@
       "borgo_type": "classico",
       "visibility": "classica",
       "tags": [
+        "fixme=Population figure is very out of date by now",
         "name=San Briccio",
         "place=village",
         "population=618",
@@ -35620,6 +35623,7 @@
       "tags": [
         "gfoss_id=3363",
         "name=Selva di Cadore",
+        "name:lld=Selva de Ciadore",
         "place=village",
         "population=563",
         "source=geodati.gfoss.it",
@@ -41106,8 +41110,8 @@
     {
       "id": "node:4436233634",
       "name": "Cividale Mantovano",
-      "lat": 45.0666023,
-      "lon": 10.4910591,
+      "lat": 45.0663977,
+      "lon": 10.4916411,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -42587,23 +42591,6 @@
         "source=Istat 2001 - geodati.gfoss.it",
         "type=multipolygon",
         "wikidata=Q18510467"
-      ],
-      "score": 85
-    },
-    {
-      "id": "relation:2513721",
-      "name": "Foppiano",
-      "lat": 45.8412013,
-      "lon": 11.0627524,
-      "type": "borgo",
-      "borgo_type": "classico",
-      "visibility": "classica",
-      "tags": [
-        "landuse=residential",
-        "name=Foppiano",
-        "place=village",
-        "type=multipolygon",
-        "wikidata=Q18509582"
       ],
       "score": 85
     },
@@ -58241,6 +58228,7 @@
         "name=Compatsch",
         "name:de=Compatsch",
         "name:it=Compatsch",
+        "name:lld=Compac",
         "place=hamlet",
         "wikidata=Q18473352",
         "wikipedia=it:Compatsch"
@@ -58775,6 +58763,25 @@
       "score": 70
     },
     {
+      "id": "node:517872863",
+      "name": "Pontives",
+      "lat": 46.5852809,
+      "lon": 11.6339351,
+      "type": "borgo",
+      "borgo_type": "classico",
+      "visibility": "classica",
+      "tags": [
+        "name=Pontives",
+        "name:de=Pontives",
+        "name:it=Pontives",
+        "name:lld=Pontives",
+        "place=hamlet",
+        "wikidata=Q18478554",
+        "wikipedia=lld:Puntives"
+      ],
+      "score": 70
+    },
+    {
       "id": "node:517882432",
       "name": "Buzzoletto",
       "lat": 44.9330628,
@@ -58823,7 +58830,8 @@
         "name:it=San Giacomo",
         "name:lld=Sacun",
         "place=hamlet",
-        "wikidata=Q124358299"
+        "wikidata=Q124358299",
+        "wikipedia=lld:Sacun"
       ],
       "score": 70
     },
@@ -58840,6 +58848,25 @@
         "name=Pra",
         "place=hamlet",
         "wikidata=Q18475892"
+      ],
+      "score": 70
+    },
+    {
+      "id": "node:519660703",
+      "name": "Soplajes - Soplases",
+      "lat": 46.5614576,
+      "lon": 11.7066174,
+      "type": "borgo",
+      "borgo_type": "classico",
+      "visibility": "classica",
+      "tags": [
+        "name=Soplajes - Soplases",
+        "name:de=Soplajes",
+        "name:it=Soplases",
+        "name:lld=Soplajes",
+        "place=hamlet",
+        "wikidata=Q119403847",
+        "wikipedia=lld:Soplajes"
       ],
       "score": 70
     },
@@ -58885,7 +58912,8 @@
         "ele=1567",
         "name=La Sëlva",
         "place=hamlet",
-        "wikidata=Q18474208"
+        "wikidata=Q18474208",
+        "wikipedia=lld:La Sëlva"
       ],
       "score": 70
     },
@@ -58904,7 +58932,8 @@
         "name:it=Plan",
         "name:lld=Plan",
         "place=hamlet",
-        "wikidata=Q116457890"
+        "wikidata=Q116457890",
+        "wikipedia=lld:Plan (frazion de Sëlva)"
       ],
       "score": 70
     },
@@ -79024,14 +79053,14 @@
     },
     {
       "id": "node:1539660363",
-      "name": "Tadio",
-      "lat": 45.5068897,
-      "lon": 11.8801917,
+      "name": "Tavo",
+      "lat": 45.5041254,
+      "lon": 11.878359,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
       "tags": [
-        "name=Tadio",
+        "name=Tavo",
         "place=hamlet",
         "wikidata=Q18498952"
       ],
@@ -90433,8 +90462,8 @@
     {
       "id": "node:2808399903",
       "name": "Fortogna",
-      "lat": 46.2259426,
-      "lon": 12.286932,
+      "lat": 46.2282017,
+      "lon": 12.2881145,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -98796,6 +98825,23 @@
       "score": 70
     },
     {
+      "id": "node:6349662795",
+      "name": "Plan de Gralba",
+      "lat": 46.5325681,
+      "lon": 11.7726886,
+      "type": "borgo",
+      "borgo_type": "classico",
+      "visibility": "classica",
+      "tags": [
+        "name=Plan de Gralba",
+        "name:lld=Plan de Gralba",
+        "place=hamlet",
+        "wikidata=Q141220940",
+        "wikipedia=lld:Plan de Gralba"
+      ],
+      "score": 70
+    },
+    {
       "id": "node:6349840806",
       "name": "Plan da Tieja",
       "lat": 46.560847,
@@ -98807,7 +98853,8 @@
         "name=Plan da Tieja",
         "name:lld=Plan da Tieja",
         "place=hamlet",
-        "wikidata=Q18475726"
+        "wikidata=Q18475726",
+        "wikipedia=lld:Plan da Tieja"
       ],
       "score": 70
     },
@@ -98823,7 +98870,8 @@
         "name=Frëina",
         "name:lld=Frëina",
         "place=hamlet",
-        "wikidata=Q113961838"
+        "wikidata=Q113961838",
+        "wikipedia=lld:Frëina (Sëlva)"
       ],
       "score": 70
     },
@@ -116312,8 +116360,8 @@
     {
       "id": "node:13481838841",
       "name": "Selvatico",
-      "lat": 45.4908003,
-      "lon": 11.947456,
+      "lat": 45.4904371,
+      "lon": 11.9473264,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -127989,6 +128037,21 @@
       "score": 70
     },
     {
+      "id": "node:14416781249",
+      "name": "Tavo",
+      "lat": 45.5025732,
+      "lon": 11.8753541,
+      "type": "borgo",
+      "borgo_type": "classico",
+      "visibility": "classica",
+      "tags": [
+        "name=Tavo",
+        "place=hamlet",
+        "wikidata=Q18498952"
+      ],
+      "score": 70
+    },
+    {
       "id": "way:27797687",
       "name": "Plars",
       "lat": 46.6855246,
@@ -138099,7 +138162,7 @@
       "id": "relation:44829",
       "name": "Vigonovo",
       "lat": 45.3877552,
-      "lon": 12.0083122,
+      "lon": 12.0083133,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -141562,7 +141625,7 @@
       "id": "relation:45394",
       "name": "Nave",
       "lat": 45.5906205,
-      "lon": 10.2909089,
+      "lon": 10.2909214,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -150359,6 +150422,7 @@
         "admin_level=8",
         "boundary=administrative",
         "name=Ziano di Fiemme",
+        "name:lld=Juan de Fiem",
         "population=1747",
         "population:date=2026-08-28",
         "ref:ISTAT=022226",
@@ -153021,6 +153085,7 @@
         "name=Santa Cristina Gherdëina - St. Christina in Gröden - Santa Cristina Valgardena",
         "name:de=St. Christina in Gröden",
         "name:it=Santa Cristina Valgardena",
+        "name:lld=Santa Cristina",
         "population=2037",
         "population:date=2026-08-28",
         "ref:ISTAT=021085",
@@ -153028,7 +153093,7 @@
         "type=boundary",
         "wikidata=Q504253",
         "wikimedia_commons=Category:Santa Cristina Gherdëina",
-        "wikipedia=it:Santa Cristina Valgardena"
+        "wikipedia=lld:Santa Cristina"
       ],
       "score": 12
     },
@@ -153423,7 +153488,7 @@
     },
     {
       "id": "relation:47265",
-      "name": "Urtijëi - St. Ulrich in Gröden - Ortisei",
+      "name": "Urtijëi - St. Ulrich - Ortisei",
       "lat": 46.5907919,
       "lon": 11.6845793,
       "type": "borgo",
@@ -153434,16 +153499,17 @@
         "admin_level=8",
         "boundary=administrative",
         "loc_name=Urtijëi",
-        "name=Urtijëi - St. Ulrich in Gröden - Ortisei",
+        "name=Urtijëi - St. Ulrich - Ortisei",
         "name:de=St. Ulrich in Gröden",
         "name:it=Ortisei",
+        "name:lld=Urtijëi",
         "population=4683",
         "population:date=2026-08-28",
         "ref:ISTAT=021061",
         "ref:catasto=G140",
         "type=boundary",
         "wikidata=Q255568",
-        "wikipedia=it:Ortisei"
+        "wikipedia=lld:Urtijëi"
       ],
       "score": 12
     },
@@ -154383,7 +154449,7 @@
     {
       "id": "relation:47304",
       "name": "Tirol - Tirolo",
-      "lat": 46.7085216,
+      "lat": 46.7085152,
       "lon": 11.1193261,
       "type": "borgo",
       "borgo_type": "classico",
@@ -158109,7 +158175,7 @@
       "id": "relation:1651597",
       "name": "Bassano del Grappa",
       "lat": 45.7726429,
-      "lon": 11.7038199,
+      "lon": 11.7038198,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -158134,7 +158200,7 @@
       "id": "relation:1651599",
       "name": "Cassola",
       "lat": 45.7473229,
-      "lon": 11.7833812,
+      "lon": 11.7833811,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
