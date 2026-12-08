@@ -3,7 +3,7 @@
   "country": "IT",
   "area": "Veneto",
   "label_it": "Veneto • Borghi (turistici + piccoli)",
-  "generated_at": "2026-12-01T20:20:01.655Z",
+  "generated_at": "2026-12-08T13:55:06.950Z",
   "places": [
     {
       "id": "node:64776973",
@@ -323,6 +323,7 @@
       "tags": [
         "gfoss_id=3353",
         "name=Rocca Pietore",
+        "name:de=Rukepraun",
         "name:lld=La Ròcia",
         "old_name:de=Rukepraun",
         "place=village",
@@ -1465,6 +1466,7 @@
         "ele=1453",
         "gfoss_id=3323",
         "name=Colle Santa Lucia",
+        "name:de=Verseil",
         "name:it=Colle Santa Lucia",
         "name:lld=Col",
         "place=village",
@@ -26690,8 +26692,8 @@
     {
       "id": "node:942907357",
       "name": "Sant'Anna",
-      "lat": 45.7090284,
-      "lon": 11.7317259,
+      "lat": 45.708998,
+      "lon": 11.7317536,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -129863,6 +129865,8 @@
         "admin_level=8",
         "boundary=administrative",
         "name=Rocca Pietore",
+        "name:de=Rukepraun",
+        "name:lld=La Ròcia",
         "old_name:de=Rukepraun",
         "population=1113",
         "population:date=2026-08-27",
@@ -139966,6 +139970,7 @@
         "name:he=ברשה",
         "name:it=Brescia",
         "name:ja=ブレシャ",
+        "name:ko=브레시아",
         "name:lmo=Brèsa",
         "name:ru=Бреша",
         "name:zh=布雷西亚",
