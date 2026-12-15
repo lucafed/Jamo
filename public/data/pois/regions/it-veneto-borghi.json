@@ -3,7 +3,7 @@
   "country": "IT",
   "area": "Veneto",
   "label_it": "Veneto • Borghi (turistici + piccoli)",
-  "generated_at": "2026-12-08T13:55:06.950Z",
+  "generated_at": "2026-12-15T22:33:51.589Z",
   "places": [
     {
       "id": "node:64776973",
@@ -7390,7 +7390,7 @@
     },
     {
       "id": "node:64777172",
-      "name": "Waidbruck - Ponte Gardena - Pruce",
+      "name": "Waidbruck - Ponte Gardena",
       "lat": 46.5982585,
       "lon": 11.5318969,
       "type": "borgo",
@@ -7398,7 +7398,7 @@
       "visibility": "classica",
       "tags": [
         "gfoss_id=2816",
-        "name=Waidbruck - Ponte Gardena - Pruce",
+        "name=Waidbruck - Ponte Gardena",
         "name:de=Waidbruck",
         "name:it=Ponte Gardena",
         "name:lld=Pruca",
@@ -7657,6 +7657,7 @@
         "gfoss_id=3318",
         "name=Castellavazzo",
         "name:ru=Кастеллаваццо",
+        "old_name=Castello Lavazzo",
         "place=village",
         "population=1716",
         "source=geodati.gfoss.it",
@@ -8447,8 +8448,8 @@
     {
       "id": "node:64778278",
       "name": "Villanova di Camposampiero",
-      "lat": 45.4905741,
-      "lon": 11.9723095,
+      "lat": 45.4905111,
+      "lon": 11.9723349,
       "type": "borgo",
       "borgo_type": "classico",
       "visibility": "classica",
@@ -45681,6 +45682,25 @@
       "score": 80
     },
     {
+      "id": "node:14485943992",
+      "name": "Bassano del Grappa",
+      "lat": 45.767146,
+      "lon": 11.7343807,
+      "type": "borgo",
+      "borgo_type": "classico",
+      "visibility": "classica",
+      "tags": [
+        "admin_level=8",
+        "name=Bassano del Grappa",
+        "place=town",
+        "population=42169",
+        "source:population=wikipedia",
+        "wikidata=Q47094",
+        "wikipedia=en:Bassano del Grappa"
+      ],
+      "score": 80
+    },
+    {
       "id": "node:62508419",
       "name": "Pieve",
       "lat": 45.7712312,
@@ -46152,21 +46172,6 @@
         "name=Fortelongo",
         "place=hamlet",
         "wikidata=Q18506317"
-      ],
-      "score": 78
-    },
-    {
-      "id": "node:13481789081",
-      "name": "Castello Lavazzo",
-      "lat": 46.2848,
-      "lon": 12.30606,
-      "type": "borgo",
-      "borgo_type": "classico",
-      "visibility": "classica",
-      "tags": [
-        "name=Castello Lavazzo",
-        "place=hamlet",
-        "wikidata=Q18496288"
       ],
       "score": 78
     },
@@ -139129,7 +139134,7 @@
     {
       "id": "relation:45018",
       "name": "Montebello Vicentino",
-      "lat": 45.4590674,
+      "lat": 45.4590753,
       "lon": 11.3762272,
       "type": "borgo",
       "borgo_type": "classico",
