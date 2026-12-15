@@ -6,7 +6,7 @@
     "lng": 10.8686,
     "radius_km": 120
   },
-  "generated_at": "2026-12-08T14:03:35.419Z",
+  "generated_at": "2026-12-15T22:49:50.216Z",
   "places": [
     {
       "id": "node:62513274",
@@ -7440,8 +7440,8 @@
     {
       "id": "node:64778278",
       "name": "Villanova di Camposampiero",
-      "lat": 45.4905741,
-      "lon": 11.9723095,
+      "lat": 45.4905111,
+      "lon": 11.9723349,
       "type": "borghi",
       "visibility": "classica",
       "tags": [
@@ -38840,7 +38840,7 @@
     {
       "id": "relation:45018",
       "name": "Montebello Vicentino",
-      "lat": 45.4590674,
+      "lat": 45.4590753,
       "lon": 11.3762272,
       "type": "borghi",
       "visibility": "classica",

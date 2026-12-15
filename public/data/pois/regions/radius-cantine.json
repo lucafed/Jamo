@@ -6,7 +6,7 @@
     "lng": 10.8686,
     "radius_km": 120
   },
-  "generated_at": "2026-12-08T14:04:32.608Z",
+  "generated_at": "2026-12-15T22:50:47.734Z",
   "places": [
     {
       "id": "node:2692275706",
@@ -5248,6 +5248,20 @@
       "score": 90
     },
     {
+      "id": "node:14483635231",
+      "name": "Levii",
+      "lat": 46.0241449,
+      "lon": 10.8187844,
+      "type": "cantine",
+      "visibility": "classica",
+      "tags": [
+        "craft=winery",
+        "name=Levii",
+        "website=https://levii.it/"
+      ],
+      "score": 90
+    },
+    {
       "id": "way:37480574",
       "name": "Cavit",
       "lat": 46.0415537,
@@ -9577,7 +9591,7 @@
         "addr:unit=A",
         "mobile=+39 348 363 6268",
         "name=Enoteca Vineria PerBacco",
-        "opening_hours=To-Sa 09:30-12:30; To-Sa 15:30-20:00",
+        "opening_hours=Tu-Sa 09:30-12:30, 15:30-20:00",
         "payment:cash=yes",
         "payment:credit_cards=yes",
         "payment:debit_cards=yes",
@@ -12127,6 +12141,20 @@
         "nobrand=yes",
         "outdoor_seating=no",
         "panoramax=14238334-01f4-460c-931b-c6945411e9ee",
+        "shop=wine"
+      ],
+      "score": 31
+    },
+    {
+      "id": "node:14488957213",
+      "name": "Enoteca Amobacco",
+      "lat": 46.2151443,
+      "lon": 11.1186405,
+      "type": "cantine",
+      "visibility": "classica",
+      "tags": [
+        "name=Enoteca Amobacco",
+        "opening_hours=Mo-Fr 09:00-13:00,15:30-19:30",
         "shop=wine"
       ],
       "score": 31
