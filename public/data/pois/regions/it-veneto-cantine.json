@@ -7,7 +7,7 @@
     "minLon": 10.2,
     "maxLon": 13.2
   },
-  "generated_at": "2026-11-19T10:50:42.231Z",
+  "generated_at": "2026-12-17T08:59:58.363Z",
   "places": [
     {
       "id": "node:12766026527",
@@ -3558,6 +3558,21 @@
       "beauty_score": 1
     },
     {
+      "id": "node:14483635231",
+      "name": "Levii",
+      "lat": 46.0241449,
+      "lon": 10.8187844,
+      "type": "cantine",
+      "visibility": "classica",
+      "tags": [
+        "craft=winery",
+        "name=Levii",
+        "website=https://levii.it/"
+      ],
+      "score": 82,
+      "beauty_score": 1
+    },
+    {
       "id": "way:30691638",
       "name": "Cantina Mezzacorona",
       "lat": 46.2041928,
@@ -3990,7 +4005,7 @@
         "addr:housenumber=26",
         "addr:postcode=25082",
         "addr:street=Via Merano",
-        "contact:phone=+39 030 269 15 00",
+        "contact:phone=+39 030 269 1500",
         "craft=winery",
         "name=Noventa Bioviticoltori",
         "operator=Pierangelo e Alessandra Noventa"
@@ -4565,7 +4580,7 @@
       "type": "cantine",
       "visibility": "chicca",
       "tags": [
-        "check_date=2025-09-29",
+        "check_date=2026-11-27",
         "craft=winery",
         "name=Reguta",
         "wheelchair=yes"
@@ -6195,6 +6210,21 @@
         "building=yes",
         "craft=winery",
         "name=Kellerei/ Cantina von Braunbach"
+      ],
+      "score": 70,
+      "beauty_score": 1
+    },
+    {
+      "id": "way:917980602",
+      "name": "Cantina ceviv",
+      "lat": 45.8276185,
+      "lon": 12.2595734,
+      "type": "cantine",
+      "visibility": "chicca",
+      "tags": [
+        "building=yes",
+        "craft=winery",
+        "name=Cantina ceviv"
       ],
       "score": 70,
       "beauty_score": 1
