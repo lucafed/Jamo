@@ -6,7 +6,7 @@
     "lng": 10.8686,
     "radius_km": 120
   },
-  "generated_at": "2026-10-13T10:18:56.492Z",
+  "generated_at": "2026-12-29T10:33:55.181Z",
   "places": [
     {
       "id": "way:48528567",
@@ -402,7 +402,7 @@
       "id": "way:1393107384",
       "name": "Aquaria",
       "lat": 45.4949341,
-      "lon": 10.6045881,
+      "lon": 10.6045932,
       "type": "relax",
       "visibility": "classica",
       "tags": [
@@ -428,6 +428,24 @@
       "score": 151
     },
     {
+      "id": "way:1594477259",
+      "name": "Esplanade Tergesteo Luxury Retreat",
+      "lat": 45.3340519,
+      "lon": 11.7854628,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "amenity=public_bath",
+        "bath:type=thermal",
+        "check_date=2026-12-14",
+        "level=0",
+        "name=Esplanade Tergesteo Luxury Retreat",
+        "opening_hours=10:00-23:00",
+        "website=https://www.esplanadetergesteo.it/piscine-e-spa/piscine-termali/"
+      ],
+      "score": 151
+    },
+    {
       "id": "node:12308269875",
       "name": "QC Terme San Pellegrino",
       "lat": 45.8414835,
@@ -447,6 +465,27 @@
         "payment:maestro=yes",
         "payment:mastercard=yes",
         "payment:visa=yes"
+      ],
+      "score": 145
+    },
+    {
+      "id": "way:310920162",
+      "name": "Terme di Comano",
+      "lat": 46.0423536,
+      "lon": 10.8821883,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "amenity=public_bath",
+        "bath:open_air=no",
+        "bath:sand_bath=no",
+        "bath:type=hot_spring",
+        "building=yes",
+        "description=SPA",
+        "email=informazioni@termecomano.it",
+        "fee=yes",
+        "name=Terme di Comano",
+        "website=https://termecomano.com/"
       ],
       "score": 145
     },
@@ -558,22 +597,16 @@
       "score": 135
     },
     {
-      "id": "way:310920162",
-      "name": "Terme di Comano",
-      "lat": 46.0423536,
-      "lon": 10.8821883,
+      "id": "way:309861388",
+      "name": "Terme di Caderzone",
+      "lat": 46.1299319,
+      "lon": 10.7567267,
       "type": "relax",
       "visibility": "classica",
       "tags": [
         "amenity=public_bath",
-        "bath:open_air=no",
-        "bath:sand_bath=no",
-        "bath:type=hot_spring",
         "building=yes",
-        "description=SPA",
-        "email=informazioni@termecomano.it",
-        "fee=yes",
-        "name=Terme di Comano"
+        "name=Terme di Caderzone"
       ],
       "score": 135
     },
@@ -696,6 +729,24 @@
         "website=https://www.carlafailela.it/"
       ],
       "score": 100
+    },
+    {
+      "id": "way:1594477268",
+      "name": "Rooftop54",
+      "lat": 45.3341792,
+      "lon": 11.785924,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "amenity=public_bath",
+        "check_date=2026-12-14",
+        "level=1",
+        "min_age=16",
+        "name=Rooftop54",
+        "opening_hours=10:00-23:00",
+        "website=https://www.esplanadetergesteo.it/piscine-e-spa/rooftop54/"
+      ],
+      "score": 96
     },
     {
       "id": "node:925495814",
@@ -1069,6 +1120,21 @@
         "bath:type=salt",
         "level=1",
         "name=Le saline"
+      ],
+      "score": 80
+    },
+    {
+      "id": "node:14491041478",
+      "name": "Bagno di vapore termale",
+      "lat": 45.3343988,
+      "lon": 11.7856908,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "amenity=public_bath",
+        "bath:type=steam_bath",
+        "level=0",
+        "name=Bagno di vapore termale"
       ],
       "score": 80
     },
@@ -1620,6 +1686,25 @@
       "score": 77
     },
     {
+      "id": "way:1539399638",
+      "name": "Piscina comunale di Abano Terme",
+      "lat": 45.3596039,
+      "lon": 11.7818226,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "building=commercial",
+        "check_date=2026-12-02",
+        "check_date:opening_hours=2026-04-10",
+        "name=Piscina comunale di Abano Terme",
+        "opening_hours=Sa-Su 09:00-19:00; Mo-Fr 09:00-21:30",
+        "phone=+39 049 812418",
+        "sport=swimming",
+        "website=https://www.abanopiscina.com/Home/"
+      ],
+      "score": 77
+    },
+    {
       "id": "node:1538479628",
       "name": "Alain Mességué",
       "lat": 45.2891081,
@@ -1930,28 +2015,6 @@
       "score": 71
     },
     {
-      "id": "way:130025069",
-      "name": "Piscina Comunale di Abano Terme",
-      "lat": 45.3588467,
-      "lon": 11.7815621,
-      "type": "relax",
-      "visibility": "classica",
-      "tags": [
-        "access=customers",
-        "addr:housenumber=+39 049 812418",
-        "check_date=2026-04-10",
-        "check_date:opening_hours=2026-04-10",
-        "covered=no",
-        "leisure=swimming_pool",
-        "location=outdoor",
-        "name=Piscina Comunale di Abano Terme",
-        "opening_hours=Sa-Su 09:00-19:00; Mo-Fr 09:00-21:30",
-        "sport=swimming",
-        "website=https://www.abanopiscina.com/Home/"
-      ],
-      "score": 71
-    },
-    {
       "id": "way:132410861",
       "name": "Golf Club Terme di Galzignano",
       "lat": 45.2905242,
@@ -2077,7 +2140,7 @@
     {
       "id": "relation:8607824",
       "name": "Hotel Terme Marconi",
-      "lat": 45.3233265,
+      "lat": 45.3233176,
       "lon": 11.7889067,
       "type": "relax",
       "visibility": "classica",
@@ -2263,6 +2326,29 @@
         "website=http://www.miradoloterme.gov.it/hh/index.php",
         "wikidata=Q30027562",
         "wikipedia=it:Miradolo Terme"
+      ],
+      "score": 65
+    },
+    {
+      "id": "node:11761418436",
+      "name": "Club Alpino Italiano - Sottosezione Darfo Boario Terme (BS)",
+      "lat": 45.8808861,
+      "lon": 10.1845677,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "addr:city=Darfo Boario Terme",
+        "addr:housenumber=10",
+        "addr:postcode=25047",
+        "addr:street=Via Quarteroni",
+        "contact:website=http://www.caidarfo.com/index.html",
+        "name=Club Alpino Italiano - Sottosezione Darfo Boario Terme (BS)",
+        "note=Sottosezione della Sezione Lovere (BG)",
+        "office=association",
+        "operator=Club Alpino Italiano",
+        "operator:short=CAI",
+        "operator:wikidata=Q795273",
+        "source:ref=9116096"
       ],
       "score": 65
     },
@@ -3754,6 +3840,32 @@
       "score": 55
     },
     {
+      "id": "node:516643344",
+      "name": "Fidenza - Salsomaggiore Terme",
+      "lat": 44.8869256,
+      "lon": 10.0899476,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "barrier=toll_booth",
+        "name=Fidenza - Salsomaggiore Terme"
+      ],
+      "score": 55
+    },
+    {
+      "id": "node:516648767",
+      "name": "Fidenza - Salsomaggiore Terme",
+      "lat": 44.887237,
+      "lon": 10.0898363,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "barrier=toll_booth",
+        "name=Fidenza - Salsomaggiore Terme"
+      ],
+      "score": 55
+    },
+    {
       "id": "node:558514712",
       "name": "Carabinieri Levico Terme",
       "lat": 46.0118108,
@@ -4291,6 +4403,19 @@
         "operator=EI Towers S.p.A.",
         "ref=12355",
         "tower:type=communication"
+      ],
+      "score": 55
+    },
+    {
+      "id": "node:3765851942",
+      "name": "Fidenza - Salsomaggiore Terme",
+      "lat": 44.8871165,
+      "lon": 10.0898723,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "barrier=toll_booth",
+        "name=Fidenza - Salsomaggiore Terme"
       ],
       "score": 55
     },
@@ -4967,13 +5092,13 @@
       "visibility": "classica",
       "tags": [
         "check_date=2023-02-11",
-        "description:it=E' molto sbiadita e praticamente illeggibile.",
         "hiking=yes",
         "information=map",
         "map:damaged=yes",
         "map_size=region",
         "map_type=topo",
         "name=Cartina Sentieri Escursionistici del Comune di Vallio Terme (BS)",
+        "note=E' molto sbiadita e praticamente non leggibile.",
         "support=pole",
         "tourism=information"
       ],
@@ -5001,13 +5126,13 @@
       "visibility": "classica",
       "tags": [
         "check_date=2023-02-15",
-        "description:it=E' molto sbiadita e praticamente illeggibile.",
         "hiking=yes",
         "information=map",
         "map:damaged=yes",
         "map_size=region",
         "map_type=topo",
         "name=Cartina Sentieri Escursionistici del Comune di Vallio Terme (BS)",
+        "note=E' molto sbiadita e praticamente illeggibile.",
         "support=pole",
         "tourism=information"
       ],
@@ -5429,6 +5554,19 @@
         "name=Abano Terme",
         "traffic_sign=city_limit",
         "traffic_sign:direction=forward"
+      ],
+      "score": 55
+    },
+    {
+      "id": "node:14325558358",
+      "name": "Union Lido Terme",
+      "lat": 45.3422923,
+      "lon": 11.797773,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "name=Union Lido Terme",
+        "tourism=camp_site"
       ],
       "score": 55
     },
@@ -6319,7 +6457,7 @@
         "addr:city=Abano Terme",
         "addr:postcode=35031",
         "addr:street=Via dei Roveri",
-        "landuse=military",
+        "disused:landuse=military",
         "name=Ex-caserma Giarre di Abano Terme"
       ],
       "score": 55
@@ -6475,7 +6613,7 @@
     {
       "id": "way:923534960",
       "name": "Cimitero vecchio di Caderzone Terme",
-      "lat": 46.1290027,
+      "lat": 46.1290026,
       "lon": 10.7572039,
       "type": "relax",
       "visibility": "classica",
@@ -6800,21 +6938,7 @@
         "amenity=police",
         "building=yes",
         "name=Comando di Polizia Locale - Abano Terme",
-        "operator=Polizia di Stato",
-        "operator:wikidata=Q897817"
-      ],
-      "score": 55
-    },
-    {
-      "id": "way:1539399638",
-      "name": "Piscina comunale di Abano Terme",
-      "lat": 45.3596267,
-      "lon": 11.7818024,
-      "type": "relax",
-      "visibility": "classica",
-      "tags": [
-        "building=commercial",
-        "name=Piscina comunale di Abano Terme"
+        "operator:wikidata=Q61634147"
       ],
       "score": 55
     },
@@ -7458,7 +7582,6 @@
         "from=Ruer de la Saetta",
         "name=Sentiero del Termen",
         "network=lwn",
-        "network:type=Local",
         "old_name=Senter del Termen",
         "operator=Club Alpino Italiano",
         "osmc:symbol=red:red:white_stripe:287A:black",
@@ -7502,8 +7625,8 @@
     {
       "id": "relation:11146005",
       "name": "Crevalcore-Porretta Terme",
-      "lat": 44.4500848,
-      "lon": 11.1541006,
+      "lat": 44.4500851,
+      "lon": 11.1541008,
       "type": "relax",
       "visibility": "classica",
       "tags": [
@@ -7644,6 +7767,20 @@
         "roundtrip=no",
         "route=road",
         "type=route"
+      ],
+      "score": 55
+    },
+    {
+      "id": "relation:21721800",
+      "name": "ZTL Abano Terme",
+      "lat": 45.3528661,
+      "lon": 11.780784,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "boundary=limited_traffic_zone",
+        "name=ZTL Abano Terme",
+        "type=boundary"
       ],
       "score": 55
     },
@@ -7849,7 +7986,7 @@
         "addr:street=Via Ottorino Carletti",
         "building=yes",
         "contact:email=info@sporthotelpanorama.it",
-        "contact:facebook=https://it-it.facebook.com/SportHotelPanoramaFaiDellaPaganella/",
+        "contact:facebook=https://www.facebook.com/SportHotelPanoramaFaiDellaPaganella",
         "contact:instagram=https://www.instagram.com/sporthotelpanorama/",
         "contact:phone=+39 0461 583134",
         "contact:twitter=https://twitter.com/shpanorama?lang=it",
@@ -7954,6 +8091,9 @@
       "visibility": "classica",
       "tags": [
         "building=yes",
+        "kids_area=yes",
+        "kids_area:indoor=yes",
+        "kids_area:outdoor=yes",
         "name=Wellnesshotel Engel",
         "operator=Hotel SPA & Gourmet Resort Engel Kohler Alois & Co. SAS/KG",
         "tourism=hotel",
@@ -7961,6 +8101,27 @@
         "website=https://www.hotel-engel.com/de/wellnesshotel-in-den-dolomiten/1-0.html"
       ],
       "score": 43
+    },
+    {
+      "id": "node:1660548640",
+      "name": "Latemar – Hotel Suites Spa",
+      "lat": 46.388444,
+      "lon": 11.664345,
+      "type": "relax",
+      "visibility": "classica",
+      "tags": [
+        "addr:city=Soraga di Fassa",
+        "addr:housenumber=5",
+        "addr:postcode=38030",
+        "addr:street=Strada de Palua",
+        "email=info@latemarhotel.com",
+        "name=Latemar – Hotel Suites Spa",
+        "phone=+39 0462 768103",
+        "stars=3",
+        "tourism=hotel",
+        "website=https://www.latemarhotel.com/"
+      ],
+      "score": 42
     },
     {
       "id": "node:3191746361",

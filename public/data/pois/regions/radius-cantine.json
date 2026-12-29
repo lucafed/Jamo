@@ -6,7 +6,7 @@
     "lng": 10.8686,
     "radius_km": 120
   },
-  "generated_at": "2026-12-22T10:02:15.259Z",
+  "generated_at": "2026-12-29T10:33:58.907Z",
   "places": [
     {
       "id": "node:2692275706",
@@ -4330,6 +4330,19 @@
       "tags": [
         "craft=winery",
         "name=Cantina Villa Giuliana"
+      ],
+      "score": 92
+    },
+    {
+      "id": "node:14520982407",
+      "name": "La cantina da Michele",
+      "lat": 45.5701393,
+      "lon": 12.1121747,
+      "type": "cantine",
+      "visibility": "classica",
+      "tags": [
+        "craft=winery",
+        "name=La cantina da Michele"
       ],
       "score": 92
     },
@@ -12753,33 +12766,6 @@
       "score": 25
     },
     {
-      "id": "node:4242983357",
-      "name": "Red - Enoteca Con Cucina",
-      "lat": 45.6910975,
-      "lon": 9.6627106,
-      "type": "cantine",
-      "visibility": "classica",
-      "tags": [
-        "addr:city=Bergamo",
-        "addr:housenumber=61",
-        "addr:postcode=24122",
-        "addr:street=Via Gianbattista Moroni",
-        "check_date=2024-03-22",
-        "loc_ref=48202",
-        "name=Red - Enoteca Con Cucina",
-        "origin=african",
-        "payment:cash=yes",
-        "payment:contactless=yes",
-        "payment:credit_cards=yes",
-        "payment:mastercard=yes",
-        "payment:visa=yes",
-        "shop=wine",
-        "source=survey",
-        "wheelchair=limited"
-      ],
-      "score": 25
-    },
-    {
       "id": "node:4243012572",
       "name": "Lunetta",
       "lat": 45.6937873,
@@ -14748,6 +14734,19 @@
       "visibility": "classica",
       "tags": [
         "name=La dispensa delle Due Travi",
+        "shop=wine"
+      ],
+      "score": 25
+    },
+    {
+      "id": "node:14520999610",
+      "name": "Mezzoste",
+      "lat": 45.5729878,
+      "lon": 12.1085978,
+      "type": "cantine",
+      "visibility": "classica",
+      "tags": [
+        "name=Mezzoste",
         "shop=wine"
       ],
       "score": 25
