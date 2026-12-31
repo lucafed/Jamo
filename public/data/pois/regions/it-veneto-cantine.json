@@ -7,7 +7,7 @@
     "minLon": 10.2,
     "maxLon": 13.2
   },
-  "generated_at": "2026-12-17T08:59:58.363Z",
+  "generated_at": "2026-12-31T09:55:39.140Z",
   "places": [
     {
       "id": "node:12766026527",
@@ -5515,6 +5515,20 @@
       "tags": [
         "craft=winery",
         "name=Piccoli"
+      ],
+      "score": 70,
+      "beauty_score": 1
+    },
+    {
+      "id": "node:14520982407",
+      "name": "La cantina da Michele",
+      "lat": 45.5701393,
+      "lon": 12.1121747,
+      "type": "cantine",
+      "visibility": "chicca",
+      "tags": [
+        "craft=winery",
+        "name=La cantina da Michele"
       ],
       "score": 70,
       "beauty_score": 1
